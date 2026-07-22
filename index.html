@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MayaBit GT - Artículos Digitales en Guatemala</title>
+    <style>
+        :root {
+            --primary-orange: #ff9900;
+            --primary-blue: #0056b3;
+            --mayan-blue: #0097a7;
+            --bg-gray: #f2f2f2;
+            --text-dark: #333;
+            --white: #fff;
+            --red-offer: #d32f2f;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-gray);
+            color: var(--text-dark);
+        }
+
+        .top-bar {
+            background-color: var(--primary-orange);
+            padding: 10px 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+        }
+
+        .marquee-container {
+            display: inline-block;
+            padding-left: 100%;
+            animation: scroll-text 20s linear infinite;
+        }
+
+        .marquee-text {
+            color: var(--white);
+            font-size: 1rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+        }
+
+        @keyframes scroll-text {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(-100%, 0); }
+        }
+        .products-section {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+            background: var(--white);
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .products-section h2 {
+            color: var(--primary-blue);
+            margin-bottom: 20px;
+            border-bottom: 3px solid var(--primary-orange);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .product-list {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .product-item {
+            background: var(--bg-gray);
+            padding: 15px;
+            border-radius: 6px;
+            border-left: 4px solid var(--mayan-blue);
+            transition: transform 0.2s;
+        }
+
+        .product-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .product-link {
+            display: block;
+            color: var(--primary-blue);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+        }
+
+        .product-link:hover {
+            text-decoration: underline;
+            color: var(--red-offer);
+        }
+
+        .product-desc {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .btn-buy {
+            display: inline-block;
+            background-color: var(--primary-orange);
+            color: var(--white);
+            padding: 8px 16px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.9rem;
+            transition: background 0.3s;
+        }
+
+        .btn-buy:hover {
+            background-color: var(--red-offer);
+        }
+        .main-content {
+            padding: 40px 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Barra Superior -->
+    <div class="top-bar">
+        <div class="marquee-container">
+            <span class="marquee-text">¡Bienvenido a MayaBit GT! Envios a todo Guatemala • Ofertas exclusivas • Tecnologia de punta</span>
+        </div>
+    </div>
+
+    <!-- Contenido Principal -->
+    <div class="main-content">
+        <h1>MayaBit GT</h1>
+        <p>Articulos digitales y accesorios para gamers y profesionales.</p>
+    </div>
+
+    <div class="products-section">
+        <h2>Productos Destacados</h2>
+        <ul class="product-list">
+            
+            <li class="product-item">
+                <a href="https://www.mercadolibre.com.mx/cable-hdmi-de-1-hdmi-macho-a-1-hdmi-macho-aomu-10m-negro-de-10m/p/MLM69022111?pdp_filters=item_id:MLM2235222755#is_advertising=true&searchVariation=MLM69022111&backend_model=search-backend&be_origin=backend&position=3&search_layout=grid&type=pad&tracking_id=a969f079-048c-4927-9f0a-5e274b745839&ad_domain=VQCATCORE_LST&ad_position=3&ad_click_id=NDE0NDZhNGEtMzI2NC00MGIzLThlNzYtZDlkNzFhM2FjOGI1" class="product-link" target="_blank">
+                    Cable HDMI AOMU 10m
+                </a>
+                <p class="product-desc">Cable de alta definicion, 10 metros, negro. Ideal para conexiones largas sin perdida de señal.</p>
+                <a href="https://www.mercadolibre.com.mx/cable-hdmi-de-1-hdmi-macho-a-1-hdmi-macho-aomu-10m-negro-de-10m/p/MLM69022111?pdp_filters=item_id:MLM2235222755#is_advertising=true&searchVariation=MLM69022111&backend_model=search-backend&be_origin=backend&position=3&search_layout=grid&type=pad&tracking_id=a969f079-048c-4927-9f0a-5e274b745839&ad_domain=VQCATCORE_LST&ad_position=3&ad_click_id=NDE0NDZhNGEtMzI2NC00MGIzLThlNzYtZDlkNzFhM2FjOGI1" class="btn-buy" target="_blank">Ver en MercadoLibre</a>
+            </li>
+
+            <li class="product-item">
+                <a href="https://www.mercadolibre.com.mx/mouse-inphic-a-9-explorador-gamer-inalambrico-12800-dpi-para-diestros/p/MLM53876978?pdp_filters=item_id:MLM4702481848#is_advertising=true&searchVariation=MLM53876978&backend_model=search-backend&be_origin=backend&position=15&search_layout=grid&type=pad&tracking_id=2bd76719-9fb1-4243-96cd-b88d2f28dbc3&ad_domain=VQCATCORE_LST&ad_position=15&ad_click_id=N2JjYTM5MmEtOGRjMy00OTI3LWJlYTgtZWNlNDdjYzVmYTk5" class="product-link" target="_blank">
+                    Mouse Inphic A9 Gamer
+                </a>
+                <p class="product-desc">Mouse inalambrico de 12800 DPI, diseñado para diestros. Alta precision para juegos.</p>
+                <a href="https://www.mercadolibre.com.mx/mouse-inphic-a-9-explorador-gamer-inalambrico-12800-dpi-para-diestros/p/MLM53876978?pdp_filters=item_id:MLM4702481848#is_advertising=true&searchVariation=MLM53876978&backend_model=search-backend&be_origin=backend&position=15&search_layout=grid&type=pad&tracking_id=2bd76719-9fb1-4243-96cd-b88d2f28dbc3&ad_domain=VQCATCORE_LST&ad_position=15&ad_click_id=N2JjYTM5MmEtOGRjMy00OTI3LWJlYTgtZWNlNDdjYzVmYTk5" class="btn-buy" target="_blank">Ver en MercadoLibre</a>
+            </li>
+
+            <li class="product-item">
+                <a href="https://www.mercadolibre.com.mx/teclado-redragon-k619-rgb-sp-horus-fs-gamer-cableado-red-esp-color-del-teclado-negro-idioma-espanol-latinoamerica/p/MLM19907556?pdp_filters=item_id:MLM1926675029#is_advertising=true&searchVariation=MLM19907556&backend_model=search-backend&be_origin=backend&position=1&search_layout=grid&type=pad&tracking_id=c0a9a823-1707-42c0-9f85-eee68e791282&ad_domain=VQCATCORE_LST&ad_position=1&ad_click_id=NWY0YzIxMTgtOTIxMi00YjJlLWEyYzgtN2IyZGUxZTQ4ZGVj" class="product-link" target="_blank">
+                    Teclado Redragon K619 RGB
+                </a>
+                <p class="product-desc">Teclado gamer cableado con iluminacion RGB, layout español latinoamericano. Color negro con acentos rojos.</p>
+                <a href="https://www.mercadolibre.com.mx/teclado-redragon-k619-rgb-sp-horus-fs-gamer-cableado-red-esp-color-del-teclado-negro-idioma-espanol-latinoamerica/p/MLM19907556?pdp_filters=item_id:MLM1926675029#is_advertising=true&searchVariation=MLM19907556&backend_model=search-backend&be_origin=backend&position=1&search_layout=grid&type=pad&tracking_id=c0a9a823-1707-42c0-9f85-eee68e791282&ad_domain=VQCATCORE_LST&ad_position=1&ad_click_id=NWY0YzIxMTgtOTIxMi00YjJlLWEyYzgtN2IyZGUxZTQ4ZGVj" class="btn-buy" target="_blank">Ver en MercadoLibre</a>
+            </li>
+
+            <li class="product-item">
+                <a href="https://www.mercadolibre.com.mx/samsung-s24-ultra-512gb-12gb-ram-gris-titanium/up/MLMU4336779510#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=12&type=product&tracking_id=b7ee0bbf-e960-4e3d-ab23-9bd069ac4d0a&wid=MLM5724037704&sid=search" class="product-link" target="_blank">
+                    Samsumg-s24-ultra-512gb-12gb-ram-gris-titanium
+                </a>
+                <p class="product-desc">Samsung-s24-ultra-512gb-12gb-ram-gris-titanium.</p>
+                <a href="https://www.mercadolibre.com.mx/samsung-s24-ultra-512gb-12gb-ram-gris-titanium/up/MLMU4336779510#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=12&type=product&tracking_id=b7ee0bbf-e960-4e3d-ab23-9bd069ac4d0a&wid=MLM5724037704&sid=search" class="btn-buy" target="_blank">Ver en mercadolibre</a>
+       
+                <li class="product-item">
+                    <a href="https://guatemaladigital.com/Cable-Matters-25-feet-Mini-HDMI-to-HDMI-Cable-(Tama%C3%B1o:25-Feet)/Producto/5426412"class="product-link" target="_blank">
+                        Cable-Matters-25-feet-Mini-HDMI-to-HDMI-Cable-
+                    </a>
+                    <p class="product-desc">Cable-Matters-25-feet-Mini-HDMI-to-HDMI-Cable-</p>
+                    <a href="https://guatemaladigital.com/Cable-Matters-25-feet-Mini-HDMI-to-HDMI-Cable-(Tama%C3%B1o:25-Feet)/Producto/5426412" class="btn-buy" target="_blank">Ver en Guatemala Digital</a> 
+                </li>
+                 
+                <li class="product-item">
+                    <a href="https://guatemaladigital.com/Rockpapa-952-Stereo-Lightweight-Foldable-Headphones-Adjustable-Headband-with-Microphone-3.5mm-for-Cellphones-Smartphones-iPhone-Tablets-Laptop-Computer-Mp34-DVD-Black-White/Producto/9273250" class="product-link" target="_blank">
+                        Rockpapa-952-Stereo-Lightweight-Foldable-Headphones-Adjustable-Headband-with-Microphone-3
+                    </a>
+                    <p class="product-desc">Rockpapa-952-Stereo-Lightweight-Foldable-Headphones-Adjustable-Headband-with-Microphone-3</p>
+                    <a href="https://guatemaladigital.com/Rockpapa-952-Stereo-Lightweight-Foldable-Headphones-Adjustable-Headband-with-Microphone-3.5mm-for-Cellphones-Smartphones-iPhone-Tablets-Laptop-Computer-Mp34-DVD-Black-White/Producto/9273250" class="btn-buy" target="_blank">Ver en Guatemaladigital</a>
+                </li>
+
+                <li class="product-item">
+                    <a href="https://guatemaladigital.com/PlayStation-4-500GB-Console-(Renewed)/ProductoP/B07D5M7SNW?dt=U2FsdGVkX19sCAxNAHYpxZL8ufQW9s6rhp%2FaWRwwFjAPaK9FWK77jWrmdkauXZrLjjTC%2F%2B7lmyQAoZ82yKtgfQyIKoZiCr2DUDhCCDxQshU%3D" class="product-link" target="_blank">
+                        PlayStation-4-500GB-Console-
+                    </a>
+                    <p class="product-desc">PlayStation-4-500GB-Console-</p>
+                    <a href="https://guatemaladigital.com/PlayStation-4-500GB-Console-(Renewed)/ProductoP/B07D5M7SNW?dt=U2FsdGVkX19sCAxNAHYpxZL8ufQW9s6rhp%2FaWRwwFjAPaK9FWK77jWrmdkauXZrLjjTC%2F%2B7lmyQAoZ82yKtgfQyIKoZiCr2DUDhCCDxQshU%3D" class="btn-buy" target="_blank">Ver en Guatemaladigital</a>
+                </li>
+
+                <li class="product-item">
+                    <a href="https://guatemaladigital.com/Super-Fast-Samsung-Charger-Type-C45W-Dual-Port-USB-C-Fast-Charger-Block-[2-Pack]-&-Extra-Long-60W-3610FT-USB-C-Cable---PD-Quick-Charging-3.0-for-Samsung-Galaxy-S25-UltraS24+S23-iPhone-16(Color:Black-Tama%C3%B1o:3FT+6FT+10FT)/ProductoP/B0DZ6J62C3?dt=U2FsdGVkX18fJpdvyeAUFayIBwOchvPKA8ZlpVhDw41BQdEyme8sSvImLWmulepn4pxDF0JGCeNBTK4jx3bCLIBqPgr22X9kFc56L1cnZM4%3D" class="product-link" target="_blank">
+                        Super-Fast-Samsung-Charger-Type-C45W-Dual-Port-USB-C-Fast-Charger-Block-
+                    </a>
+                    <p class="product-desc">Super-Fast-Samsung-Charger-Type-C45W-Dual-Port-USB-C-Fast-Charger-Block-</p>
+                    <a href="https://guatemaladigital.com/Super-Fast-Samsung-Charger-Type-C45W-Dual-Port-USB-C-Fast-Charger-Block-[2-Pack]-&-Extra-Long-60W-3610FT-USB-C-Cable---PD-Quick-Charging-3.0-for-Samsung-Galaxy-S25-UltraS24+S23-iPhone-16(Color:Black-Tama%C3%B1o:3FT+6FT+10FT)/ProductoP/B0DZ6J62C3?dt=U2FsdGVkX18fJpdvyeAUFayIBwOchvPKA8ZlpVhDw41BQdEyme8sSvImLWmulepn4pxDF0JGCeNBTK4jx3bCLIBqPgr22X9kFc56L1cnZM4%3D" class="btn-buy" target="_blank">Ver en Guatemaladigital</a>
+                </li>
+                <li class="product-item">
+                    <a href="https://guatemaladigital.com/HP-OmniBook-3-17.3-inch-Laptop-PC-FHD-Display-AMD-Ryzen-3-30-8-GB-RAM-512-GB-SSD-AMD-Radeon-610M-Graphics-Windows-11-Home-Mica-Silver-17-dp0199nr/ProductoP/B0GQB1LPTR?dt=U2FsdGVkX19CV2tRvRibuaumjzkF3YNYmHckc736W96FqhcMW40XwfvJfvUYJ%2Bp7g%2FpG5rCBMeUE1dU%2Bdx69dLyoI5e7wpkxRQlZLT35G24%3D" class="product-link" target="_blank"> 
+                        HP-OmniBook-3-17
+                    </a>
+                    <p class="product-desc">HP-OmniBook-3-17 </p>
+                    <a href="https://guatemaladigital.com/HP-OmniBook-3-17.3-inch-Laptop-PC-FHD-Display-AMD-Ryzen-3-30-8-GB-RAM-512-GB-SSD-AMD-Radeon-610M-Graphics-Windows-11-Home-Mica-Silver-17-dp0199nr/ProductoP/B0GQB1LPTR?dt=U2FsdGVkX19CV2tRvRibuaumjzkF3YNYmHckc736W96FqhcMW40XwfvJfvUYJ%2Bp7g%2FpG5rCBMeUE1dU%2Bdx69dLyoI5e7wpkxRQlZLT35G24%3D" class="btn-buy" target="_blank">Ver en Guatemaladigital</a>
+                </li>
+            <li class="product-item">
+                <a href="https://guatemaladigital.com/Alienware-18-Area-51-Gaming-Laptop-AA18250-18.0%22-WQXGA-300Hz-3ms-Display-Intel-Core-Ultra-9-275HX-NVIDIA-GeForce-RTX-5080-Graphics-32GB-2x16GB-DDR5-2TB-NVMe-M.2-PCIe-Gen5-SSD-2MP-FHD-IR-Camera/ProductoP/B0F5WVJBC2?dt=U2FsdGVkX1%2FcvOpBAsSUAkoksUxGMDrz17%2BZKYGIzxfdphcav9tgseMG71XavZR6KoYx%2Fa6ZpMWREPf4TZs1Y27kaWglSq%2FwFh%2FOHubual0%3D" class="product-link" target="_blank">
+                    Alienware-18-Area-51-Gaming-Laptop-AA18250-18
+                </a>
+                <p class="product-desc">Alienware-18-Gaming-Laptop-AA18250-18</p>
+                <a href="https://guatemaladigital.com/Alienware-18-Area-51-Gaming-Laptop-AA18250-18.0%22-WQXGA-300Hz-3ms-Display-Intel-Core-Ultra-9-275HX-NVIDIA-GeForce-RTX-5080-Graphics-32GB-2x16GB-DDR5-2TB-NVMe-M.2-PCIe-Gen5-SSD-2MP-FHD-IR-Camera/ProductoP/B0F5WVJBC2?dt=U2FsdGVkX1%2FcvOpBAsSUAkoksUxGMDrz17%2BZKYGIzxfdphcav9tgseMG71XavZR6KoYx%2Fa6ZpMWREPf4TZs1Y27kaWglSq%2FwFh%2FOHubual0%3D" class="btn-buy" target="_blank">Ver en Guatemaladigital</a>
+            </li>
+        </ul>
+
+    </div>
+
+</body>
+</html>
+
+<!-- Para el Profe: esta es una previa del codigo y no es todo ia :< solo algunas partes si nos apoyamos de ella
+  pero aun nos falta agragar mas productos y las imagenes para asi terminar a un 80% sin contar el servidor -->
+
+  <!-- Para mi grupo: si revisan el codigo revisen bien cada cosa para que lo aprendan tambien ustedes :v
+   no todos los codigos son iguales si le van a meter algo miren bien en donde lo van a meter ya que si meten mal alo o borran algo de
+   nada va a servir nuestro esfuerzo para ir metiendo todo sin errores :<    -->
